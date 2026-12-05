@@ -22,3 +22,14 @@ graph LR
     C --> D[AI-Assisted Pattern & Anomaly Recognition]
     D --> E[Spatial Layout Diagnostics & Design Feedback]
     E --> A
+---
+
+#### 3. Methodological Layers
+1. **Spatial & Environmental Encoding:** Mapping geometric variables (enclosure, sightlines, proportions, lighting transitions) within controlled physical or virtual environments.
+2. **Biometric & Physiological Sensing:** Non-invasive capture of physiological signals (such as EDA and HRV, expandable toward multimodal sensing protocols) to detect micro-stress, cognitive load, and spatial comfort shifts in real time.
+3. **Diagnostic Translation:** Correlating physiological shifts with specific spatial coordinates to identify hidden layout bottlenecks or experiential qualities.
+
+---
+
+#### 4. Collaboration & Open Science
+This repository serves as an open conceptual and methodological reference for interdisciplinary collaborations bridging **architecture, environmental psychology, biomedical sensing, and adaptive building systems**.
