@@ -22,6 +22,8 @@ graph LR
     C --> D[AI-Assisted Pattern & Anomaly Recognition]
     D --> E[Spatial Layout Diagnostics & Design Feedback]
     E --> A
+```
+
 ---
 
 #### 3. Methodological Layers
